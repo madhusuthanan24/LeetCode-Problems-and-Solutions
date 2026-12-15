@@ -5,8 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/madhusuthanan24/LeetCode-Problems-and-Solutions/tree/master/2413-smallest-even-multiple) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/madhusuthanan24/LeetCode-Problems-and-Solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Number Theory
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/madhusuthanan24/LeetCode-Problems-and-Solutions/tree/master/2413-smallest-even-multiple) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/madhusuthanan24/LeetCode-Problems-and-Solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
