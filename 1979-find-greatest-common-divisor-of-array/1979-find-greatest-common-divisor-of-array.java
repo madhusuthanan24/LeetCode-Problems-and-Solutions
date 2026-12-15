@@ -6,9 +6,12 @@ class Solution {
             min=Math.min(min,num);
             max=Math.max(max,num);
         }
-        return gcd(min,max);
-    }
-    public static int gcd(int a,int b){
-        return b==0?a:gcd(b,a%b);
+        int gcd=1;
+        for(int i=1;i<min+1;i++){
+            if(min%i==0 &&max%i==0){
+                gcd=i;
+            }
+        }
+        return gcd;
     }
 }
